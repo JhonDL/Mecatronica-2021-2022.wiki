@@ -33,3 +33,5 @@ Esta es una separacion
 
 **Resalto con negrita**
 *Cursiva*
+
+`code`
