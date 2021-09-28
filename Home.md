@@ -39,3 +39,12 @@ Esta es una separacion
 ![Imgur](https://imgur.com/UlneIas)
 ![](https://imgur.com/a/nNsHLs2)
 La imagen
+
+```python
+a = 5
+b = 4
+a+b
+def hola(a):
+   print(a)
+
+```
