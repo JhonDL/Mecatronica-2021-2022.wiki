@@ -39,7 +39,7 @@ Esta es una separacion
 ![Imgur](https://i.imgur.com/UlneIas.png)
 
 ![](https://i.imgur.com/63alH5K.jpeg)
-La imagen
+
 
 ```python
 a = 5
