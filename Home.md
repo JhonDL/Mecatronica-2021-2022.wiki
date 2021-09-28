@@ -36,5 +36,6 @@ Esta es una separacion
 
 `code`
 
-![Imgur](https://imgur.com/UlneIas)
+[Imgur](https://imgur.com/UlneIas)
+https://imgur.com/a/nNsHLs2
 La imagen
