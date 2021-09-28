@@ -15,4 +15,5 @@ Esto es una prueba. Es un texto en mdown...
 Esto no es un salto de linea
 
 Esto es un salto de linea (doble enter o doble espacio al final)  
-Try
+Try  
+                                 Al principio los espacios se los come             y                entre medias no 
