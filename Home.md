@@ -31,5 +31,5 @@ Esta es una separacion
 
 > aqui
 
-** Resalto con negrita**
-* Cursiva *
+**Resalto con negrita**
+*Cursiva*
