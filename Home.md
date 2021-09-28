@@ -36,5 +36,5 @@ Esta es una separacion
 
 `code`
 
-![i]([Imgur](https://imgur.com/UlneIas))
+![Imgur](https://imgur.com/UlneIas)
 La imagen
