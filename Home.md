@@ -30,3 +30,6 @@ Esta es una separacion
 3. Termino
 
 > aqui
+
+** Resalto con negrita**
+* Cursiva *
