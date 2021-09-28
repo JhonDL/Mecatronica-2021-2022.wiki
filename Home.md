@@ -12,5 +12,5 @@
 ###### Encabezado de nivel 6
 
 Esto es una prueba. Es un texto en mdown...
-
-Si o que
+Esto no es un salto de linea
+Esto es un salto de linea (doble enter)
