@@ -11,4 +11,4 @@
 
 ###### Encabezado de nivel 6
 
-####### Encabezado de nivel 7
+Esto es una prueba. Es un texto en mdown...
