@@ -36,4 +36,4 @@ Esta es una separacion
 
 `code`
 
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F47%2FPNG_transparency_demonstration_1.png%2F300px-PNG_transparency_demonstration_1.png&imgrefurl=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FPortable_Network_Graphics&tbnid=5IxF3SEFP-u-vM&vet=12ahUKEwjOtqeEyaHzAhVJHBoKHdmOBWMQMygAegUIARDLAQ..i&docid=Evy-u6WdUu9aNM&w=300&h=225&q=png&client=ubuntu&ved=2ahUKEwjOtqeEyaHzAhVJHBoKHdmOBWMQMygAegUIARDLAQ)
+![](https://commons.wikimedia.org/wiki/File:PNG_transparency_demonstration_1.png)
