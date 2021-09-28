@@ -36,6 +36,6 @@ Esta es una separacion
 
 `code`
 
-![i](https://commons.wikimedia.org/wiki/File:PNG_transparency_demonstration_1.png)
+![i](https://imgur.com/63alH5K)
 
 La imagen
