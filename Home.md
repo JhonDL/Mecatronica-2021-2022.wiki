@@ -39,7 +39,7 @@ b) Mover un fichero de una carpeta a otra implica dos operaciones: una de elimin
 
 a) Añade en el fichero README.md la siguiente línea al final:
 
-´![](Ejercicio2-img1.gif)´
+    ![](Ejercicio2-img1.gif)
 
 (El nombre del fichero debe ser el mismo que el del ejercicio 2)
 
