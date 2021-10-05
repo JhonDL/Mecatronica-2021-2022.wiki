@@ -36,4 +36,16 @@ b) Mover un fichero de una carpeta a otra implica dos operaciones: una de elimin
 
 ### Ejercicio 4
 
+
+a) Añade en el fichero README.md la siguiente línea al final:
+
+´![](Ejercicio2-img1.gif)´
+
+(El nombre del fichero debe ser el mismo que el del ejercicio 2)
+
+b) Haz el commit y súbelo al repositorio
+
+c) Entra en tu repositorio remoto de github con el navegador, y ve hasta la carpeta P0. Observa lo que ha ocurrido...
+
+
 ![](imagenes/ej4.png)
