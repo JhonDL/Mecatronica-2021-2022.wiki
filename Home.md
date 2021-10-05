@@ -6,11 +6,11 @@ Wiki de la bitacora de la asignatura de Mecatrónica.
 
 ### Ejercicio 1
 
-    a) Crea los ficheros de texto prueba1.txt, prueba2.txt, prueba3.txt y prueba4.txt desde el VSCode. Mete en cada uno de ellos un texto cualquiera, de la longitud que quieras
+a) Crea los ficheros de texto prueba1.txt, prueba2.txt, prueba3.txt y prueba4.txt desde el VSCode. Mete en cada uno de ellos un texto cualquiera, de la longitud que quieras
 
-    b) Haz un único commit añadiendo estos 4 ficheros
+b) Haz un único commit añadiendo estos 4 ficheros
 
-    c) Sincroniza el repositorio y comprueba que los 4 ficheros se han subido, y que efectivamente todos forman parte de un único commit
+c) Sincroniza el repositorio y comprueba que los 4 ficheros se han subido, y que efectivamente todos forman parte de un único commit
 
 ![](imagenes/ej1.png)
 
