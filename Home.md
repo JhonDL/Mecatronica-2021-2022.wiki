@@ -21,5 +21,19 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
     a) Imagen: Ejercicio2-img1.gif
     b) Imagen: Ejercicio2-img2.jpg
 
-![](Ejercicio2-img2.jpg)
+![](imagenes/ej2.png)
 
+### Ejercicio 3
+
+
+a) Elimina el fichero prueba4.txt del repositorio, que añadiste en el ejercicio 1. Haz un commit con este cambio
+
+![](imagenes/ej3.a.png)
+
+b) Mover un fichero de una carpeta a otra implica dos operaciones: una de eliminación y otra de añadir un fichero nuevo. Mueve los ficheros prueba1.txt, prueba2.txt y prueba3.txt a la carpeta Prueba que deberás crear. Haz un commit con todos los cambios del apartado b
+
+![](imagenes/ej3.b.png)
+
+### Ejercicio 4
+
+![](imagenes/ej4.png)
