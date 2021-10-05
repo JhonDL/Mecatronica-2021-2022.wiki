@@ -1,51 +1,25 @@
+Wiki de la bitacora de la asignatura de Mecatrónica.
 
 ***
 
-# Esto es un encabezado de Nivel 1
+# Practica 1  
 
-## Encabezado de nivel 2
+### Ejercicio 1
 
-### Encabezado de nivel 3
+    a) Crea los ficheros de texto prueba1.txt, prueba2.txt, prueba3.txt y prueba4.txt desde el VSCode. Mete en cada uno de ellos un texto cualquiera, de la longitud que quieras
 
-#### Encabezado de nivel 4
+    b) Haz un único commit añadiendo estos 4 ficheros
 
-##### Encabezado de nivel 5
+    c) Sincroniza el repositorio y comprueba que los 4 ficheros se han subido, y que efectivamente todos forman parte de un único commit
 
-###### Encabezado de nivel 6
+![](imagenes/ej1.png)
 
-Esto es una prueba. Es un texto en mdown...
-Esto no es un salto de linea
+### Ejercicio 2
 
-Esto es un salto de linea (doble enter o doble espacio al final)  
-Try  
-                                 Al principio los espacios se los come             y                entre medias tambien  
-"                                                                     fff
+Sube estas dos imágenes al repositorio, cada una con su propio commit:
 
+    a) Imagen: Ejercicio2-img1.gif
+    b) Imagen: Ejercicio2-img2.jpg
 
-***
-Esta es una separacion
+![](imagenes/ej2.png)
 
-1. Poniendo puntos
-2. Continuo...
-3. Termino
-
-> aqui
-
-**Resalto con negrita**
-*Cursiva*
-
-`code`
-
-![Imgur](https://i.imgur.com/UlneIas.png)
-
-![](https://i.imgur.com/63alH5K.jpeg)
-
-
-```python
-a = 5
-b = 4
-a+b
-def hola(a):
-   print(a)
-
-```
