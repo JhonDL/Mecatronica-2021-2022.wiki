@@ -21,5 +21,5 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
     a) Imagen: Ejercicio2-img1.gif
     b) Imagen: Ejercicio2-img2.jpg
 
-![](imagenes/ej2.png)
+![](Ejercicio2-img2.jpg)
 
