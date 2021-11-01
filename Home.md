@@ -51,3 +51,9 @@ c) Entra en tu repositorio remoto de github con el navegador, y ve hasta la carp
 ![](imagenes/ej4.png)
 
 ***
+
+# Practica 2
+
+Reto 1: Cabeza de un robot
+
+
