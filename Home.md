@@ -12,7 +12,7 @@ b) Haz un único commit añadiendo estos 4 ficheros
 
 c) Sincroniza el repositorio y comprueba que los 4 ficheros se han subido, y que efectivamente todos forman parte de un único commit
 
-![](imagenes/ej1.png)
+![](https://github.com/JhonDL/Mecatronica-2021-2022/blob/main/practica1/imagenes/ej1.png)
 
 ### Ejercicio 2
 
@@ -21,25 +21,23 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
     a) Imagen: Ejercicio2-img1.gif
     b) Imagen: Ejercicio2-img2.jpg
 
-![](imagenes/ej2.png)
+![](https://github.com/JhonDL/Mecatronica-2021-2022/blob/main/practica1/imagenes/ej2.png)
 
 ### Ejercicio 3
 
 
 a) Elimina el fichero prueba4.txt del repositorio, que añadiste en el ejercicio 1. Haz un commit con este cambio
 
-![](imagenes/ej3.a.png)
+![](https://github.com/JhonDL/Mecatronica-2021-2022/blob/main/practica1/imagenes/ej3a.png)
 
 b) Mover un fichero de una carpeta a otra implica dos operaciones: una de eliminación y otra de añadir un fichero nuevo. Mueve los ficheros prueba1.txt, prueba2.txt y prueba3.txt a la carpeta Prueba que deberás crear. Haz un commit con todos los cambios del apartado b
 
-![](imagenes/ej3.b.png)
+![](https://github.com/JhonDL/Mecatronica-2021-2022/blob/main/practica1/imagenes/ej3b.png)
 
 ### Ejercicio 4
 
 
 a) Añade en el fichero README.md la siguiente línea al final:
-
-    ![](Ejercicio2-img1.gif)
 
 (El nombre del fichero debe ser el mismo que el del ejercicio 2)
 
@@ -48,7 +46,7 @@ b) Haz el commit y súbelo al repositorio
 c) Entra en tu repositorio remoto de github con el navegador, y ve hasta la carpeta P0. Observa lo que ha ocurrido...
 
 
-![](imagenes/ej4.png)
+![](https://github.com/JhonDL/Mecatronica-2021-2022/blob/main/practica1/imagenes/ej4.png)
 
 ***
 
