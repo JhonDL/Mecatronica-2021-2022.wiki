@@ -62,5 +62,5 @@ Reto 1: Cabeza de un robot
 
 Reto 1: Vistas
 
-![](practica3/reto1.png)
+![](https://github.com/JhonDL/Mecatronica-2021-2022/blob/main/practica3/reto1.png)
 
