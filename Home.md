@@ -56,4 +56,11 @@ c) Entra en tu repositorio remoto de github con el navegador, y ve hasta la carp
 
 Reto 1: Cabeza de un robot
 
+***
+
+# Practica 3
+
+Reto 1: Vistas
+
+![]()(practica3/reto1.png)
 
