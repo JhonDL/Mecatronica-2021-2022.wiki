@@ -64,3 +64,10 @@ Reto 1: Vistas
 
 ![](https://github.com/JhonDL/Mecatronica-2021-2022/blob/main/practica3/reto1.png)
 
+
+Reto 2: Traslaciones y rotaciones
+
+
+
+
+Reto 3: Pieza de mecano
