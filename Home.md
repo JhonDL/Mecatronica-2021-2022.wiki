@@ -62,5 +62,5 @@ Reto 1: Cabeza de un robot
 
 Reto 1: Vistas
 
-![]()(practica3/reto1.png)
+![](practica3/reto1.png)
 
